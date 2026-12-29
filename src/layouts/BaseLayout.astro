@@ -52,6 +52,7 @@ const homePath = pagePath("home", locale);
 const personStructuredData = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": new URL("#person", siteMetadata.url).toString(),
   description: metadata.description,
   email: individualInquiryEmail,
   image: socialImageUrl,
@@ -130,6 +131,7 @@ const personStructuredData = {
       type="application/ld+json"
       set:html={JSON.stringify(personStructuredData)}
     />
+    <slot name="head" />
     <PostHog />
   </head>
   <body class="site-shell">
@@ -289,6 +291,7 @@ const personStructuredData = {
       column-gap: var(--space-sm);
       row-gap: 0;
       padding-block: var(--space-sm);
+      flex-direction: row-reverse;
     }
     .site-wordmark {
       flex-basis: 100%;

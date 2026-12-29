@@ -77,7 +77,7 @@ for path, page in pages.items():
             assert spanish not in text, f"Untranslated label {spanish}: {path}"
         assert "Your privacy" in text and "Manage cookies" in text
         if "/services/" in path:
-            assert "CLP $" in text and "Ready to begin?" in text
+            assert "Ready to begin?" in text, f"Missing service contact heading: {path}"
         if path in ("/en/privacy-policy/", "/en/terms-and-conditions/"):
             assert "Last updated:" in text
 

@@ -11,20 +11,20 @@ const inquiry = {
   ),
 };
 export const homeMetadata = {
-  title: "Fernanda Prieto",
+  title: "Image consulting in Santiago and online",
   description:
-    "Image psychology, executive presence, and personal transformation.",
+    "Image consulting and personal color analysis with Fernanda Prieto, psychologist and image consultant. Studio in Las Condes, Santiago, and online sessions.",
 } satisfies HomeMetadata;
 export const homeContent = {
   hero: {
-    eyebrow: "Psychology · Coaching · Image",
+    eyebrow: "Psychology · Image consulting",
     title: "Fernanda Prieto",
     description:
-      "A more conscious way to connect with your image, your identity, and your presence.",
+      "Psychology-informed personal image consulting to connect your style with your identity and feel confident choosing what to wear.",
     primaryCta: inquiry,
     image: {
       src: spanish.hero.image.src,
-      alt: "A woman in a fuchsia blazer and yellow blouse holds a pink lily.",
+      alt: "Fernanda in a fuchsia blazer and yellow blouse holds a pink lily.",
     },
   },
   methodology: {
@@ -54,9 +54,9 @@ export const homeContent = {
   },
   services: {
     eyebrow: "Services",
-    title: "A presence that feels like you.",
+    title: "Personal image consulting and color analysis.",
     description:
-      "One-to-one guidance so your image clearly expresses who you are, how you want to feel, and where you’re going.",
+      "Explore personal color analysis, image consulting, personal shopping, and wardrobe detox. Individual studio appointments in Las Condes, Santiago, and online sessions; let’s discuss the right format for your service.",
     groupEyebrow: "One-to-one guidance",
     groupTitle: "For you",
     groupDescription:
@@ -64,7 +64,7 @@ export const homeContent = {
     action: inquiry,
     image: {
       src: spanish.services.image!.src,
-      alt: "A woman in a red suit displays color swatch fans for personal color analysis.",
+      alt: "Fernanda in a red suit displays color swatch fans for personal color analysis.",
     },
     services: services.map((service) => ({
       title: service.title,
@@ -135,7 +135,7 @@ export const homeContent = {
     },
     portrait: {
       src: spanish.authority.portrait.src,
-      alt: "Portrait of a woman in a light blue vest and trousers against a yellow background.",
+      alt: "Portrait of Fernanda in a light blue vest and trousers against a yellow background.",
     },
   },
 } satisfies HomeContent;

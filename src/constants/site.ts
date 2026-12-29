@@ -3,5 +3,6 @@ import { homeMetadata } from "@content/home";
 
 export const siteMetadata = {
   ...homeMetadata,
+  title: "Fernanda Prieto",
   url: siteUrl,
 };
