@@ -2,10 +2,45 @@
 import ServiceDetailSection from "@components/sections/ServiceDetailSection.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import type { ServiceDetail } from "@app-types/services";
+import { getLocale, pagePath } from "@lib/i18n";
+import { siteMetadata } from "@constants/site";
+import { ui } from "@content/ui";
 interface Props {
   service: ServiceDetail;
 }
 const { service } = Astro.props;
+const locale = getLocale(Astro.currentLocale);
+const homeLabel = ui[locale].breadcrumbHome;
+const homeUrl = new URL(pagePath("home", locale), siteMetadata.url).toString();
+const serviceUrl = new URL(
+  pagePath(service.id, locale),
+  siteMetadata.url,
+).toString();
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": `${serviceUrl}#service`,
+      name: service.title,
+      description: service.description,
+      url: serviceUrl,
+      provider: { "@id": new URL("#person", siteMetadata.url).toString() },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: homeLabel, item: homeUrl },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: service.title,
+          item: serviceUrl,
+        },
+      ],
+    },
+  ],
+};
 ---
 
 <BaseLayout
@@ -13,5 +48,11 @@ const { service } = Astro.props;
   title={service.metadata.title}
   description={service.metadata.description}
 >
+  <script
+    slot="head"
+    is:inline
+    type="application/ld+json"
+    set:html={JSON.stringify(structuredData)}
+  />
   <ServiceDetailSection service={service} />
 </BaseLayout>

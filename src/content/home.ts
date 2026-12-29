@@ -7,17 +7,17 @@ import { services } from "./services";
 import { pagePath } from "@lib/i18n";
 
 export const homeMetadata = {
-  title: "Fernanda Prieto",
+  title: "Asesoría de imagen en Santiago y online",
   description:
-    "Psicología de la imagen, presencia ejecutiva y transformación personal.",
+    "Asesoría de imagen y colorimetría con Fernanda Prieto, psicóloga y asesora de imagen. Atención en Las Condes, Santiago, y sesiones online.",
 } satisfies HomeMetadata;
 
 export const homeContent = {
   hero: {
-    eyebrow: "Psicología · Coaching · Imagen",
+    eyebrow: "Psicología · Asesoría de imagen",
     title: "Fernanda Prieto",
     description:
-      "Una forma más consciente de habitar tu imagen, tu identidad y tu presencia.",
+      "Asesoría de imagen personal desde la psicología para conectar tu estilo con tu identidad y sentirte segura al elegir qué vestir.",
     primaryCta: {
       label: "Hablemos de tu proceso",
       href: individualInquiryWhatsAppHref(
@@ -26,7 +26,7 @@ export const homeContent = {
     },
     image: {
       src: heroImage,
-      alt: "Una mujer con blazer fucsia y blusa amarilla sostiene un lirio rosado.",
+      alt: "Fernanda con blazer fucsia y blusa amarilla sostiene un lirio rosado.",
     },
   },
   methodology: {
@@ -55,9 +55,9 @@ export const homeContent = {
   },
   services: {
     eyebrow: "Servicios",
-    title: "Una presencia que se siente propia.",
+    title: "Asesoría de imagen personal y colorimetría.",
     description:
-      "Un acompañamiento uno a uno para que tu imagen exprese con claridad quién eres, cómo quieres sentirte y hacia dónde vas.",
+      "Explora los servicios de colorimetría, asesoría de imagen, personal shopper y clóset detox. Atención individual en estudio en Las Condes, Santiago, y sesiones online; conversemos sobre la modalidad adecuada para tu servicio.",
     groupEyebrow: "Acompañamiento uno a uno",
     groupTitle: "Para ti",
     groupDescription:
@@ -70,7 +70,7 @@ export const homeContent = {
     },
     image: {
       src: individualServicesImage,
-      alt: "Una mujer con traje rojo muestra abanicos de muestras de color para un análisis de colorimetría.",
+      alt: "Fernanda con traje rojo muestra abanicos de muestras de color para un análisis de colorimetría.",
     },
     services: services.map((service) => ({
       title: service.title,
@@ -141,7 +141,7 @@ export const homeContent = {
     },
     portrait: {
       src: authorityPortrait,
-      alt: "Retrato de una mujer con chaleco y pantalón celestes sobre un fondo amarillo.",
+      alt: "Retrato de Fernanda con chaleco y pantalón celestes sobre un fondo amarillo.",
     },
   },
 } satisfies HomeContent;

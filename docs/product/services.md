@@ -4,6 +4,10 @@
 
 Este documento define el catálogo de servicios individuales del MVP y su orientación de contenido. Es la fuente de verdad de negocio para la sección de Servicios y sus páginas de detalle.
 
+## Modalidades de atención
+
+Fernanda ofrece atención presencial en su estudio en Las Condes, Santiago, Chile, y sesiones online. Confirmar con cada clienta la modalidad adecuada para el servicio; no se presume que todos los servicios puedan realizarse online. No publicar la dirección particular del estudio.
+
 ## Voz de los servicios
 
 Cada servicio debe sentirse cercano, claro y seguro. La imagen se presenta como una herramienta de autoconocimiento y expresión: no como una regla estética, una tendencia ni una promesa de transformación instantánea.

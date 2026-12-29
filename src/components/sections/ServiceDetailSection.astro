@@ -1,6 +1,6 @@
 ---
 import { ui } from "@content/ui";
-import { getLocale } from "@lib/i18n";
+import { getLocale, pagePath } from "@lib/i18n";
 import { Image } from "astro:assets";
 import ButtonLink from "@components/ui/ButtonLink.astro";
 import Container from "@components/ui/Container.astro";
@@ -8,7 +8,8 @@ import Section from "@components/ui/Section.astro";
 import type { ServiceDetail } from "@app-types/services";
 import serviceDetailHero from "../../assets/images/service-detail-hero.png";
 
-const text = ui[getLocale(Astro.currentLocale)];
+const locale = getLocale(Astro.currentLocale);
+const text = ui[locale];
 
 interface Props {
   service: ServiceDetail;
@@ -35,6 +36,14 @@ const deliverablesId = `${service.slug}-deliverables`;
       <Container size="content">
         <div class="service-hero-content">
           <div class="service-hero-intro">
+            <nav
+              aria-label={text.breadcrumbs}
+              class="service-breadcrumbs type-body-small"
+            >
+              <a href={pagePath("home", locale)}>{text.breadcrumbHome}</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">{service.title}</span>
+            </nav>
             <p class="type-eyebrow">{service.eyebrow}</p>
             <h1 id={`${service.slug}-title`} class="type-display-l">
               {service.title}
@@ -188,6 +197,17 @@ const deliverablesId = `${service.slug}-deliverables`;
       .service-hero-intro {
         display: grid;
         gap: var(--space-lg);
+      }
+
+      .service-breadcrumbs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-sm);
+        color: var(--color-deep-indigo);
+      }
+
+      .service-breadcrumbs a {
+        color: inherit;
       }
 
       .service-details-heading {
