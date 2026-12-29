@@ -53,6 +53,6 @@ For Google, the reviewed official configuration docs describe author-entered tit
 
 ## First-version boundaries and trial checks
 
-Payments stay outside the website. Keep the existing rule that marketing pages do not publish service prices unless the user changes that scope. Hosted booking links can replace service-specific WhatsApp inquiry CTAs without adding a server adapter or storing Google OAuth tokens in this Astro site.
+Payments stay outside the website. Marketing pages display the confirmed service prices defined in [the service catalog](../product/services.md). Hosted booking links can replace service-specific WhatsApp inquiry CTAs without adding a server adapter or storing Google OAuth tokens in this Astro site.
 
 Before committing to a provider, test a 60-, 80-, and 90-minute service; both language paths; busy-calendar conflicts; two clients attempting the same slot; cancellation and rescheduling; reminders; mobile booking; the Full follow-up process; hourly duration selection; and prerequisite approval. Decide physical locations, travel buffers, booking notice, cancellation policy, and the exact Google calendar to use. A provider’s intake question alone is not proof that a client completed a prerequisite.

@@ -49,14 +49,10 @@ const deliverablesId = `${service.slug}-deliverables`;
                   </div>
                 )
               }
-              {
-                service.contracting && (
-                  <div>
-                    <dt>{text.price}</dt>
-                    <dd>{service.contracting}</dd>
-                  </div>
-                )
-              }
+              <div>
+                <dt>{text.price}</dt>
+                <dd>{service.price}</dd>
+              </div>
             </dl>
           </div>
         </div>

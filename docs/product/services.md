@@ -8,7 +8,7 @@ Este documento define el catálogo de servicios individuales del MVP y su orient
 
 Cada servicio debe sentirse cercano, claro y seguro. La imagen se presenta como una herramienta de autoconocimiento y expresión: no como una regla estética, una tendencia ni una promesa de transformación instantánea.
 
-La escritura debe explicar con precisión qué se trabaja y qué recibe la clienta. La duración y los requisitos previos deben mostrarse cuando estén confirmados. Los precios no se publican en el sitio.
+La escritura debe explicar con precisión qué se trabaja y qué recibe la clienta. La duración, el valor y los requisitos previos deben mostrarse cuando estén confirmados. Los precios se expresan en pesos chilenos (CLP).
 
 ## Colorimetría
 
@@ -28,9 +28,9 @@ Determinaremos los colores que te benefician mediante drapeado de telas y los ll
 * Propuesta de combinaciones.
 * Informe digital personalizado.
 
-### Duración
+### Duración y valor
 
-Duración: 1 hora.
+Duración: 1 hora. Valor: $69.900.
 
 ## Asesoría de Imagen Básica
 
@@ -50,7 +50,7 @@ Analizaremos colorimetría, morfología y estilo personal para identificar los c
 * Informe personalizado digitalizado.
 * Videollamada para revisión de informe.
 
-Duración: 1 hora 30 min.
+Duración: 1 hora 30 min. Valor: $159.000.
 
 ## Asesoría de Imagen Full
 
@@ -73,7 +73,7 @@ Profundizaremos en colorimetría, morfología, visagismo y estilo personal para 
 * Informe personalizado digitalizado.
 * Videollamada para revisión de informe.
 
-Duración: 2 sesiones de 1 hora 30 min.
+Duración: 2 sesiones de 1 hora 30 min. Valor: $240.000.
 
 ## Colorimetría + Morfología
 
@@ -90,7 +90,7 @@ Identificaremos los colores que te benefician y estudiaremos tu tipo de cuerpo p
 * Análisis de colorimetría.
 * Estudio de morfología.
 
-Duración: 1 hora 20 min.
+Duración: 1 hora 20 min. Valor: $120.000.
 
 ## Personal Shopper
 
@@ -111,7 +111,7 @@ Recibirás orientación durante tus compras para elegir con intención y aprovec
 
 Pasar antes por una Colorimetría y Morfología Express.
 
-Servicio: contratado por hora.
+Valor: $40.000 por hora.
 
 ## Clóset Detox
 
@@ -133,7 +133,7 @@ Revisaremos tu clóset para tomar decisiones claras sobre tus prendas y aprovech
 
 Pasar antes por una Colorimetría y Morfología Express.
 
-Servicio: contratado por hora.
+Valor: $40.000 por hora.
 
 ## Nombres, navegación y CTA
 
