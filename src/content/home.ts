@@ -26,7 +26,7 @@ export const homeContent = {
     },
     image: {
       src: heroImage,
-      alt: "Una mujer con blazer oscuro en un estudio de tonos piedra.",
+      alt: "Una mujer con blazer fucsia y blusa amarilla sostiene un lirio rosado.",
     },
   },
   methodology: {
@@ -70,7 +70,7 @@ export const homeContent = {
     },
     image: {
       src: individualServicesImage,
-      alt: "Fotografía editorial de referencia de una persona de espaldas con vestuario naranja y tela rosa en un interior cálido, pendiente de reemplazo por fotografía final.",
+      alt: "Una mujer con traje rojo muestra abanicos de muestras de color para un análisis de colorimetría.",
     },
     services: services.map((service) => ({
       title: service.title,
@@ -141,7 +141,7 @@ export const homeContent = {
     },
     portrait: {
       src: authorityPortrait,
-      alt: "Retrato editorial de referencia de una mujer de perfil, pendiente de reemplazo por una fotografía de Fernanda Prieto.",
+      alt: "Retrato de una mujer con chaleco y pantalón celestes sobre un fondo amarillo.",
     },
   },
 } satisfies HomeContent;

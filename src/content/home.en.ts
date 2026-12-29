@@ -24,7 +24,7 @@ export const homeContent = {
     primaryCta: inquiry,
     image: {
       src: spanish.hero.image.src,
-      alt: "A woman wearing a dark blazer in a stone-toned studio.",
+      alt: "A woman in a fuchsia blazer and yellow blouse holds a pink lily.",
     },
   },
   methodology: {
@@ -64,7 +64,7 @@ export const homeContent = {
     action: inquiry,
     image: {
       src: spanish.services.image!.src,
-      alt: "Editorial reference photograph of a person seen from behind wearing orange with pink fabric in a warm interior, awaiting replacement with the final photograph.",
+      alt: "A woman in a red suit displays color swatch fans for personal color analysis.",
     },
     services: services.map((service) => ({
       title: service.title,
@@ -135,7 +135,7 @@ export const homeContent = {
     },
     portrait: {
       src: spanish.authority.portrait.src,
-      alt: "Editorial reference portrait of a woman in profile, awaiting replacement with a photograph of Fernanda Prieto.",
+      alt: "Portrait of a woman in a light blue vest and trousers against a yellow background.",
     },
   },
 } satisfies HomeContent;
