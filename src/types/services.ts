@@ -17,7 +17,7 @@ export interface ServiceDetail {
   eyebrow: string;
   title: string;
   duration?: string;
-  contracting?: string;
+  price: string;
   lead: string;
   description: string;
   deliverablesLabel: string;
